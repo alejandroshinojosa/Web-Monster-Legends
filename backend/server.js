@@ -1,12 +1,15 @@
 import express from "express";
 import mongoose from "mongoose";
+import cors from "cors";
 import {
   getAllMonsters,
   getMonsterById,
-  getMonsterByName
+  getMonsterByName,
+  searchMonstersByName
 } from "./services/monsterService.js";
 
 const app = express();
+app.use(cors());
 
 await mongoose.connect(
   "mongodb://127.0.0.1:27017/monstruos"
@@ -69,6 +72,22 @@ app.get("/api/monsters/:id", async (req, res) => {
   } catch (error) {
     console.error(error);
     res.status(500).json({ error: error.message });
+  }
+});
+
+app.get("/api/monsters/searchall/:name", async (req, res) => {
+  try {
+    const monsters = await searchMonstersByName(
+      req.params.name
+    );
+
+    res.json(monsters);
+  } catch (error) {
+    console.error(error);
+
+    res.status(500).json({
+      error: error.message
+    });
   }
 });
 
