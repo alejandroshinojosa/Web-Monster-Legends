@@ -60,6 +60,26 @@ app.get("/api/monsters/search/:name", async (req, res) => {
 
 });
 
+
+app.get("/api/monsters/name/:name", async (req, res) => {
+  try {
+    const monster = await getMonsterByName(req.params.name);
+
+    if (!monster) {
+      return res.status(404).json({
+        error: "Monster no encontrado",
+      });
+    }
+
+    res.json(monster);
+  } catch (error) {
+    console.error(error);
+    res.status(500).json({
+      error: error.message,
+    });
+  }
+});
+
 app.get("/api/monsters/:id", async (req, res) => {
   try {
     const monster = await getMonsterById(req.params.id);
