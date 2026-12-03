@@ -3,7 +3,7 @@ import lordHayman from "../assets/profile/Lord Hayman.png";
 import lordInheritor from "../assets/profile/Lord Inheritor.png";
 import lordNebotus from "../assets/profile/Lord Nebotus.png";
 import nebotusEvilLord from "../assets/profile/Nebotus Evil Lord.png";
-import ophiuchus from "../assets/profile/Ophiuchus th Zodiac.png";
+import ophiuchus from "../assets/profile/Ophiuchus the Zodiac.png";
 import uriel from "../assets/profile/Uriel the Divine.png";
 
 const monsterImages = {
@@ -12,7 +12,7 @@ const monsterImages = {
   "Lord Inheritor": lordInheritor,
   "Lord Nebotus": lordNebotus,
   "Nebotus Evil Lord": nebotusEvilLord,
-  "Ophiuchus th Zodiac": ophiuchus,
+  "Ophiuchus the Zodiac": ophiuchus,
   "Uriel the Divine": uriel,
 };
 
