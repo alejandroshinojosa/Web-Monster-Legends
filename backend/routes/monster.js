@@ -2,13 +2,26 @@ const express = require("express");
 
 const {
   getAllMonsters,
-  getMonsterById
+  getMonsterById,
+  getMonsterByName
 } = require("../services/monsterService");
 
 const router = express.Router();
 
 router.get("/", (req, res) => {
   res.json(getAllMonsters());
+});
+
+router.get("/search/:name", async (req, res) => {
+  const monster = await getMonsterByName(req.params.name);
+
+  if (!monster) {
+    return res.status(404).json({
+      error: "Monster not found"
+    });
+  }
+
+  res.json(monster);
 });
 
 router.get("/:id", (req, res) => {
