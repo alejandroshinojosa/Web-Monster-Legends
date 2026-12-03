@@ -1,7 +1,9 @@
 import { useState } from "react";
 import MonsterCard from "../components/MonsterCard";
+import { useNavigate } from "react-router-dom";
 
 export default function Home() {
+  const navigate = useNavigate();
   const [search, setSearch] = useState("");
   const [monsters, setMonsters] = useState([]);
 
@@ -21,6 +23,7 @@ export default function Home() {
     <h1>MonsterDex</h1>
 
     <p>Conectado a MongoDB</p>
+    
 
     <input
       type="text"
@@ -33,12 +36,18 @@ export default function Home() {
       Buscar
     </button>
 
-    {monsters.map((monster) => (
-  <MonsterCard
+{monsters.map((monster) => (
+  <div
     key={monster.id}
-    monster={monster}
-  />
-))}
+    onClick={() =>
+      navigate(
+        `/monster/${encodeURIComponent(monster.name)}`
+      )
+    }
+  >
+    <MonsterCard monster={monster} />
   </div>
+))}
+</div>
 );
 }
