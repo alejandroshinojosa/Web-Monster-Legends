@@ -1,8 +1,24 @@
-import "./App.css";
-import Home from "./pages/Home";
+import { Routes, Route } from "react-router-dom";
+
+import HomePage from "./pages/Home";
+import MonsterPage from "./pages/MonsterPage";
 
 function App() {
-  return <Home />;
+  return (
+    <Routes>
+
+      <Route
+        path="/"
+        element={<HomePage />}
+      />
+
+      <Route
+        path="/monster/:name"
+        element={<MonsterPage />}
+      />
+
+    </Routes>
+  );
 }
 
 export default App;
