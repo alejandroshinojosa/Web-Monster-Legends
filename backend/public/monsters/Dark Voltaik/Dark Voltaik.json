@@ -1,443 +1,566 @@
 {
-  "id": 2878,
-  "monsterDexId": 927,
-  "name": "Dark Voltaik",
-  "searchAliases": [
-    "dark voltaik",
-    "dark-voltaik",
-    "mythic_dark_dark_voltaik"
-  ],
-  "internalName": "monster_darkvoltaik_nameKey",
-  "rarity": 6,
-  "origin": "metropolitan",
-  "elements": [
-    {
-      "id": "d",
-      "name": "Oscuridad",
-      "icon": "assets/elements/dark.png"
-    }
-  ],
-  "sprites": {
-    "static": {
-      "src": "assets/monsters/dark-voltaik/mythic_dark_dark_voltaik_3.png",
-      "alt": "Dark Voltaik",
-      "format": "png",
-      "assetRequired": true
+  "meta": {
+    "image": "basic_mythic_dark_dark_voltaik_3_v1_HD_spine-3-8-59_astc_breathe_spritesheet.png",
+    "size": {
+      "w": 1326,
+      "h": 2254
     },
-    "animated": {
-      "enabled": true,
-      "runtime": "spine-3.8.59",
-      "atlas": "assets/monsters/dark-voltaik/mythic_dark_dark_voltaik.atlas",
-      "skeleton": "assets/monsters/dark-voltaik/mythic_dark_dark_voltaik.skel",
-      "texture": "assets/monsters/dark-voltaik/mythic_dark_dark_voltaik.png",
-      "defaultAnimation": "idle",
-      "loop": true,
-      "assetRequired": true
-    },
-    "spritesheets": {
-      "enabled": false,
-      "preferredForWeb": true,
-      "defaultAnimation": "breathe",
-      "animations": {},
-      "note": "Añadir PNG+JSON exportados cuando estén disponibles."
+    "animation": "breathe",
+    "duration": 1.3333333730697632,
+    "frameCount": 60,
+    "frameMode": "frames",
+    "fps": 45,
+    "exportScale": 2,
+    "layout": "grid",
+    "cols": 8,
+    "rows": 8,
+    "gap": 2,
+    "cell": {
+      "w": 164,
+      "h": 280,
+      "gap": 2
     }
   },
-  "traits": [
+  "frames": [
     {
-      "id": 2521,
-      "resolved": true,
-      "key": "trait_darkvoltaik",
-      "displayName": "Darkvoltaik",
-      "type": "empty_attack",
-      "hiddenInBattle": [
-        2103
-      ],
-      "traits": [
-        {
-          "rank": 0,
-          "id": 2006,
-          "resolved": true,
-          "key": "trait_Hardened",
-          "displayName": "Hardened",
-          "type": "trait_hardened",
-          "nameKey": "trait_Hardened_nameKey",
-          "descriptionKey": "trait_Hardened_descriptionKey",
-          "params": {
-            "percentage": 20
-          },
-          "icon": "assets/traits/trait-hardened_trait.png"
-        },
-        {
-          "rank": 1,
-          "id": 2013,
-          "resolved": true,
-          "key": "trait_Possessed",
-          "displayName": "Possessed",
-          "type": "empty_attack",
-          "nameKey": "trait_Possessed_nameKey",
-          "descriptionKey": "trait_Possessed_descriptionKey",
-          "params": {
-            "removeIds": [
-              128,
-              136,
-              151,
-              186,
-              237,
-              242,
-              25015,
-              25018,
-              25127,
-              4119,
-              4136,
-              4147,
-              25182
-            ],
-            "blocks": {
-              "otherStatus": [
-                128,
-                136,
-                151,
-                186,
-                237,
-                242,
-                25015,
-                25018,
-                25127,
-                4119,
-                4136,
-                4147,
-                25182
-              ]
-            }
-          },
-          "icon": "assets/traits/trait-immunity_possession_trait.png"
-        },
-        {
-          "rank": 3,
-          "id": 2103,
-          "resolved": true,
-          "key": "sc_dodgearea",
-          "displayName": "Sc Dodgearea",
-          "type": "status_caster",
-          "nameKey": "sc_dodgearea_nameKey",
-          "descriptionKey": "sc_dodgearea_descriptionKey",
-          "params": {
-            "list": [
-              {
-                "id": 91820
-              }
-            ]
-          },
-          "icon": "assets/traits/trait-area_dodge_sc_trait.png",
-          "referencedStatusIds": [
-            91820
-          ],
-          "resolvedStatuses": [],
-          "unresolvedStatusIds": [
-            91820
-          ]
-        }
-      ]
+      "name": "breathe_0000",
+      "x": 0,
+      "y": 0,
+      "w": 164,
+      "h": 280,
+      "col": 0,
+      "row": 0
+    },
+    {
+      "name": "breathe_0001",
+      "x": 166,
+      "y": 0,
+      "w": 164,
+      "h": 280,
+      "col": 1,
+      "row": 0
+    },
+    {
+      "name": "breathe_0002",
+      "x": 332,
+      "y": 0,
+      "w": 164,
+      "h": 280,
+      "col": 2,
+      "row": 0
+    },
+    {
+      "name": "breathe_0003",
+      "x": 498,
+      "y": 0,
+      "w": 164,
+      "h": 280,
+      "col": 3,
+      "row": 0
+    },
+    {
+      "name": "breathe_0004",
+      "x": 664,
+      "y": 0,
+      "w": 164,
+      "h": 280,
+      "col": 4,
+      "row": 0
+    },
+    {
+      "name": "breathe_0005",
+      "x": 830,
+      "y": 0,
+      "w": 164,
+      "h": 280,
+      "col": 5,
+      "row": 0
+    },
+    {
+      "name": "breathe_0006",
+      "x": 996,
+      "y": 0,
+      "w": 164,
+      "h": 280,
+      "col": 6,
+      "row": 0
+    },
+    {
+      "name": "breathe_0007",
+      "x": 1162,
+      "y": 0,
+      "w": 164,
+      "h": 280,
+      "col": 7,
+      "row": 0
+    },
+    {
+      "name": "breathe_0008",
+      "x": 0,
+      "y": 282,
+      "w": 164,
+      "h": 280,
+      "col": 0,
+      "row": 1
+    },
+    {
+      "name": "breathe_0009",
+      "x": 166,
+      "y": 282,
+      "w": 164,
+      "h": 280,
+      "col": 1,
+      "row": 1
+    },
+    {
+      "name": "breathe_0010",
+      "x": 332,
+      "y": 282,
+      "w": 164,
+      "h": 280,
+      "col": 2,
+      "row": 1
+    },
+    {
+      "name": "breathe_0011",
+      "x": 498,
+      "y": 282,
+      "w": 164,
+      "h": 280,
+      "col": 3,
+      "row": 1
+    },
+    {
+      "name": "breathe_0012",
+      "x": 664,
+      "y": 282,
+      "w": 164,
+      "h": 280,
+      "col": 4,
+      "row": 1
+    },
+    {
+      "name": "breathe_0013",
+      "x": 830,
+      "y": 282,
+      "w": 164,
+      "h": 280,
+      "col": 5,
+      "row": 1
+    },
+    {
+      "name": "breathe_0014",
+      "x": 996,
+      "y": 282,
+      "w": 164,
+      "h": 280,
+      "col": 6,
+      "row": 1
+    },
+    {
+      "name": "breathe_0015",
+      "x": 1162,
+      "y": 282,
+      "w": 164,
+      "h": 280,
+      "col": 7,
+      "row": 1
+    },
+    {
+      "name": "breathe_0016",
+      "x": 0,
+      "y": 564,
+      "w": 164,
+      "h": 280,
+      "col": 0,
+      "row": 2
+    },
+    {
+      "name": "breathe_0017",
+      "x": 166,
+      "y": 564,
+      "w": 164,
+      "h": 280,
+      "col": 1,
+      "row": 2
+    },
+    {
+      "name": "breathe_0018",
+      "x": 332,
+      "y": 564,
+      "w": 164,
+      "h": 280,
+      "col": 2,
+      "row": 2
+    },
+    {
+      "name": "breathe_0019",
+      "x": 498,
+      "y": 564,
+      "w": 164,
+      "h": 280,
+      "col": 3,
+      "row": 2
+    },
+    {
+      "name": "breathe_0020",
+      "x": 664,
+      "y": 564,
+      "w": 164,
+      "h": 280,
+      "col": 4,
+      "row": 2
+    },
+    {
+      "name": "breathe_0021",
+      "x": 830,
+      "y": 564,
+      "w": 164,
+      "h": 280,
+      "col": 5,
+      "row": 2
+    },
+    {
+      "name": "breathe_0022",
+      "x": 996,
+      "y": 564,
+      "w": 164,
+      "h": 280,
+      "col": 6,
+      "row": 2
+    },
+    {
+      "name": "breathe_0023",
+      "x": 1162,
+      "y": 564,
+      "w": 164,
+      "h": 280,
+      "col": 7,
+      "row": 2
+    },
+    {
+      "name": "breathe_0024",
+      "x": 0,
+      "y": 846,
+      "w": 164,
+      "h": 280,
+      "col": 0,
+      "row": 3
+    },
+    {
+      "name": "breathe_0025",
+      "x": 166,
+      "y": 846,
+      "w": 164,
+      "h": 280,
+      "col": 1,
+      "row": 3
+    },
+    {
+      "name": "breathe_0026",
+      "x": 332,
+      "y": 846,
+      "w": 164,
+      "h": 280,
+      "col": 2,
+      "row": 3
+    },
+    {
+      "name": "breathe_0027",
+      "x": 498,
+      "y": 846,
+      "w": 164,
+      "h": 280,
+      "col": 3,
+      "row": 3
+    },
+    {
+      "name": "breathe_0028",
+      "x": 664,
+      "y": 846,
+      "w": 164,
+      "h": 280,
+      "col": 4,
+      "row": 3
+    },
+    {
+      "name": "breathe_0029",
+      "x": 830,
+      "y": 846,
+      "w": 164,
+      "h": 280,
+      "col": 5,
+      "row": 3
+    },
+    {
+      "name": "breathe_0030",
+      "x": 996,
+      "y": 846,
+      "w": 164,
+      "h": 280,
+      "col": 6,
+      "row": 3
+    },
+    {
+      "name": "breathe_0031",
+      "x": 1162,
+      "y": 846,
+      "w": 164,
+      "h": 280,
+      "col": 7,
+      "row": 3
+    },
+    {
+      "name": "breathe_0032",
+      "x": 0,
+      "y": 1128,
+      "w": 164,
+      "h": 280,
+      "col": 0,
+      "row": 4
+    },
+    {
+      "name": "breathe_0033",
+      "x": 166,
+      "y": 1128,
+      "w": 164,
+      "h": 280,
+      "col": 1,
+      "row": 4
+    },
+    {
+      "name": "breathe_0034",
+      "x": 332,
+      "y": 1128,
+      "w": 164,
+      "h": 280,
+      "col": 2,
+      "row": 4
+    },
+    {
+      "name": "breathe_0035",
+      "x": 498,
+      "y": 1128,
+      "w": 164,
+      "h": 280,
+      "col": 3,
+      "row": 4
+    },
+    {
+      "name": "breathe_0036",
+      "x": 664,
+      "y": 1128,
+      "w": 164,
+      "h": 280,
+      "col": 4,
+      "row": 4
+    },
+    {
+      "name": "breathe_0037",
+      "x": 830,
+      "y": 1128,
+      "w": 164,
+      "h": 280,
+      "col": 5,
+      "row": 4
+    },
+    {
+      "name": "breathe_0038",
+      "x": 996,
+      "y": 1128,
+      "w": 164,
+      "h": 280,
+      "col": 6,
+      "row": 4
+    },
+    {
+      "name": "breathe_0039",
+      "x": 1162,
+      "y": 1128,
+      "w": 164,
+      "h": 280,
+      "col": 7,
+      "row": 4
+    },
+    {
+      "name": "breathe_0040",
+      "x": 0,
+      "y": 1410,
+      "w": 164,
+      "h": 280,
+      "col": 0,
+      "row": 5
+    },
+    {
+      "name": "breathe_0041",
+      "x": 166,
+      "y": 1410,
+      "w": 164,
+      "h": 280,
+      "col": 1,
+      "row": 5
+    },
+    {
+      "name": "breathe_0042",
+      "x": 332,
+      "y": 1410,
+      "w": 164,
+      "h": 280,
+      "col": 2,
+      "row": 5
+    },
+    {
+      "name": "breathe_0043",
+      "x": 498,
+      "y": 1410,
+      "w": 164,
+      "h": 280,
+      "col": 3,
+      "row": 5
+    },
+    {
+      "name": "breathe_0044",
+      "x": 664,
+      "y": 1410,
+      "w": 164,
+      "h": 280,
+      "col": 4,
+      "row": 5
+    },
+    {
+      "name": "breathe_0045",
+      "x": 830,
+      "y": 1410,
+      "w": 164,
+      "h": 280,
+      "col": 5,
+      "row": 5
+    },
+    {
+      "name": "breathe_0046",
+      "x": 996,
+      "y": 1410,
+      "w": 164,
+      "h": 280,
+      "col": 6,
+      "row": 5
+    },
+    {
+      "name": "breathe_0047",
+      "x": 1162,
+      "y": 1410,
+      "w": 164,
+      "h": 280,
+      "col": 7,
+      "row": 5
+    },
+    {
+      "name": "breathe_0048",
+      "x": 0,
+      "y": 1692,
+      "w": 164,
+      "h": 280,
+      "col": 0,
+      "row": 6
+    },
+    {
+      "name": "breathe_0049",
+      "x": 166,
+      "y": 1692,
+      "w": 164,
+      "h": 280,
+      "col": 1,
+      "row": 6
+    },
+    {
+      "name": "breathe_0050",
+      "x": 332,
+      "y": 1692,
+      "w": 164,
+      "h": 280,
+      "col": 2,
+      "row": 6
+    },
+    {
+      "name": "breathe_0051",
+      "x": 498,
+      "y": 1692,
+      "w": 164,
+      "h": 280,
+      "col": 3,
+      "row": 6
+    },
+    {
+      "name": "breathe_0052",
+      "x": 664,
+      "y": 1692,
+      "w": 164,
+      "h": 280,
+      "col": 4,
+      "row": 6
+    },
+    {
+      "name": "breathe_0053",
+      "x": 830,
+      "y": 1692,
+      "w": 164,
+      "h": 280,
+      "col": 5,
+      "row": 6
+    },
+    {
+      "name": "breathe_0054",
+      "x": 996,
+      "y": 1692,
+      "w": 164,
+      "h": 280,
+      "col": 6,
+      "row": 6
+    },
+    {
+      "name": "breathe_0055",
+      "x": 1162,
+      "y": 1692,
+      "w": 164,
+      "h": 280,
+      "col": 7,
+      "row": 6
+    },
+    {
+      "name": "breathe_0056",
+      "x": 0,
+      "y": 1974,
+      "w": 164,
+      "h": 280,
+      "col": 0,
+      "row": 7
+    },
+    {
+      "name": "breathe_0057",
+      "x": 166,
+      "y": 1974,
+      "w": 164,
+      "h": 280,
+      "col": 1,
+      "row": 7
+    },
+    {
+      "name": "breathe_0058",
+      "x": 332,
+      "y": 1974,
+      "w": 164,
+      "h": 280,
+      "col": 2,
+      "row": 7
+    },
+    {
+      "name": "breathe_0059",
+      "x": 498,
+      "y": 1974,
+      "w": 164,
+      "h": 280,
+      "col": 3,
+      "row": 7
     }
-  ],
-  "skills": {
-    "recommendedIds": [
-      16043,
-      16046,
-      16047,
-      16048
-    ],
-    "specialSkillId": 700322,
-    "items": [
-      {
-        "id": 16041,
-        "categories": [
-          "default"
-        ],
-        "resolved": true,
-        "key": "skill_darkvoltaik_returnedhero",
-        "displayName": "Returnedhero",
-        "nameKey": "skill_darkvoltaik_returnedhero_nameKey",
-        "descriptionKey": "skill_darkvoltaik_returnedhero_descriptionKey",
-        "type": "collection",
-        "element": "t",
-        "power": 40,
-        "staminaCost": 30,
-        "accuracy": 100,
-        "cooldown": 0,
-        "rounds": 0,
-        "areaAttack": false,
-        "target": 1,
-        "ranged": false,
-        "aiBenefit": "attack",
-        "fxId": "fx_ball_explosions_dark",
-        "fxVersion": 1,
-        "sfxId": 2339,
-        "effectIds": [
-          90037
-        ],
-        "effects": [],
-        "unresolvedEffectIds": [
-          90037
-        ]
-      },
-      {
-        "id": 16042,
-        "categories": [
-          "default"
-        ],
-        "resolved": true,
-        "key": "skill_darkvoltaik_powerthirsty",
-        "displayName": "Powerthirsty",
-        "nameKey": "skill_darkvoltaik_powerthirsty_nameKey",
-        "descriptionKey": "skill_darkvoltaik_powerthirsty_descriptionKey",
-        "type": "collection",
-        "element": "d",
-        "power": 25,
-        "staminaCost": 30,
-        "accuracy": 100,
-        "cooldown": 0,
-        "rounds": 0,
-        "areaAttack": true,
-        "target": 1,
-        "ranged": true,
-        "aiBenefit": "attack",
-        "fxId": "fx_dark_rays",
-        "fxVersion": 1,
-        "sfxId": 2337,
-        "effectIds": [
-          90022
-        ],
-        "effects": [],
-        "unresolvedEffectIds": [
-          90022
-        ]
-      },
-      {
-        "id": 16043,
-        "categories": [
-          "tier_1"
-        ],
-        "resolved": true,
-        "key": "skill_darkvoltaik_20000volts",
-        "displayName": "20000Volts",
-        "nameKey": "skill_darkvoltaik_20000volts_nameKey",
-        "descriptionKey": "skill_darkvoltaik_20000volts_descriptionKey",
-        "type": "collection",
-        "element": "t",
-        "power": 35,
-        "staminaCost": 42,
-        "accuracy": 95,
-        "cooldown": 2,
-        "rounds": 0,
-        "areaAttack": false,
-        "target": 1,
-        "ranged": false,
-        "aiBenefit": "attack",
-        "fxId": "fx_electric_ball_dark",
-        "fxVersion": 1,
-        "sfxId": 2336,
-        "effectIds": [
-          90032,
-          90535
-        ],
-        "effects": [],
-        "unresolvedEffectIds": [
-          90032,
-          90535
-        ]
-      },
-      {
-        "id": 16044,
-        "categories": [
-          "tier_1"
-        ],
-        "resolved": true,
-        "key": "skill_darkvoltaik_corruptedenergy",
-        "displayName": "Corruptedenergy",
-        "nameKey": "skill_darkvoltaik_corruptedenergy_nameKey",
-        "descriptionKey": "skill_darkvoltaik_corruptedenergy_descriptionKey",
-        "type": "collection",
-        "element": "d",
-        "power": 0,
-        "staminaCost": 48,
-        "accuracy": 100,
-        "cooldown": 3,
-        "rounds": 0,
-        "areaAttack": false,
-        "target": -1,
-        "ranged": false,
-        "aiBenefit": "buff",
-        "fxId": "fx_rounded_aura_dark_rocks",
-        "fxVersion": 1,
-        "sfxId": 4334,
-        "effectIds": [
-          90367,
-          90167,
-          90537
-        ],
-        "effects": [],
-        "unresolvedEffectIds": [
-          90367,
-          90167,
-          90537
-        ]
-      },
-      {
-        "id": 16045,
-        "categories": [
-          "tier_2"
-        ],
-        "resolved": true,
-        "key": "skill_darkvoltaik_resentmentfog",
-        "displayName": "Resentmentfog",
-        "nameKey": "skill_darkvoltaik_resentmentfog_nameKey",
-        "descriptionKey": "skill_darkvoltaik_resentmentfog_descriptionKey",
-        "type": "collection",
-        "element": "d",
-        "power": 0,
-        "staminaCost": 38,
-        "accuracy": 95,
-        "cooldown": 4,
-        "rounds": 0,
-        "areaAttack": false,
-        "target": 1,
-        "ranged": false,
-        "aiBenefit": "attack",
-        "fxId": "fx_dark_rays",
-        "fxVersion": 1,
-        "sfxId": 2337,
-        "effectIds": [
-          91820,
-          90784
-        ],
-        "effects": [],
-        "unresolvedEffectIds": [
-          91820,
-          90784
-        ]
-      },
-      {
-        "id": 16046,
-        "categories": [
-          "tier_2"
-        ],
-        "resolved": true,
-        "key": "skill_darkvoltaik_darkassault",
-        "displayName": "Darkassault",
-        "nameKey": "skill_darkvoltaik_darkassault_nameKey",
-        "descriptionKey": "skill_darkvoltaik_darkassault_descriptionKey",
-        "type": "collection",
-        "element": "d",
-        "power": 15,
-        "staminaCost": 54,
-        "accuracy": 95,
-        "cooldown": 0,
-        "rounds": 0,
-        "areaAttack": false,
-        "target": 1,
-        "ranged": false,
-        "aiBenefit": "attack",
-        "fxId": "fx_ball_explosions_dark",
-        "fxVersion": 1,
-        "sfxId": 2339,
-        "effectIds": [
-          90012,
-          90535
-        ],
-        "effects": [],
-        "unresolvedEffectIds": [
-          90012,
-          90535
-        ]
-      },
-      {
-        "id": 16047,
-        "categories": [
-          "tier_3"
-        ],
-        "resolved": true,
-        "key": "skill_darkvoltaik_50000volts",
-        "displayName": "50000Volts",
-        "nameKey": "skill_darkvoltaik_50000volts_nameKey",
-        "descriptionKey": "skill_darkvoltaik_50000volts_descriptionKey",
-        "type": "collection",
-        "element": "t",
-        "power": 50,
-        "staminaCost": 45,
-        "accuracy": 95,
-        "cooldown": 4,
-        "rounds": 0,
-        "areaAttack": false,
-        "target": 1,
-        "ranged": false,
-        "aiBenefit": "attack",
-        "fxId": "fx_electric_ball_dark",
-        "fxVersion": 1,
-        "sfxId": 2336,
-        "effectIds": [
-          90047,
-          90535
-        ],
-        "effects": [],
-        "unresolvedEffectIds": [
-          90047,
-          90535
-        ]
-      },
-      {
-        "id": 16048,
-        "categories": [
-          "tier_3"
-        ],
-        "resolved": true,
-        "key": "skill_darkvoltaik_darkshocks",
-        "displayName": "Darkshocks",
-        "nameKey": "skill_darkvoltaik_darkshocks_nameKey",
-        "descriptionKey": "skill_darkvoltaik_darkshocks_descriptionKey",
-        "type": "collection",
-        "element": "d",
-        "power": 35,
-        "staminaCost": 52,
-        "accuracy": 95,
-        "cooldown": 1,
-        "rounds": 0,
-        "areaAttack": false,
-        "target": 1,
-        "ranged": false,
-        "aiBenefit": "attack",
-        "fxId": "fx_dark_rays",
-        "fxVersion": 1,
-        "sfxId": 2337,
-        "effectIds": [
-          90032,
-          90019,
-          90535
-        ],
-        "effects": [],
-        "unresolvedEffectIds": [
-          90032,
-          90019,
-          90535
-        ]
-      },
-      {
-        "id": 700322,
-        "categories": [
-          "special"
-        ],
-        "resolved": false,
-        "unresolvedReason": "No existe en habilidades.json; se conserva el ID original."
-      }
-    ]
-  },
-  "metadata": {
-    "combatRole": "ATTACKER",
-    "relicCategories": [
-      2,
-      1
-    ],
-    "awakeningId": null,
-    "sourceCatalog": "Monsters.json"
-  }
+  ]
 }
