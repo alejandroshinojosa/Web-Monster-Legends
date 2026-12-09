@@ -1,3 +1,4 @@
+import "dotenv/config";
 import express from "express";
 import mongoose from "mongoose";
 import cors from "cors";
@@ -11,8 +12,15 @@ import {
 } from "./services/monsterService.js";
 
 const app = express();
+const PORT = process.env.PORT || 3001;
+const MONGODB_URI =
+  process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/monstruos";
 
-app.use(cors());
+app.use(
+  cors({
+    origin: process.env.FRONTEND_URL || true,
+  })
+);
 
 // Servir sprites y JSON
 app.use(
@@ -20,9 +28,13 @@ app.use(
   express.static("./public/monsters")
 );
 
-await mongoose.connect(
-  "mongodb://127.0.0.1:27017/monstruos"
-);
+if (!process.env.MONGODB_URI) {
+  console.warn(
+    "Aviso: MONGODB_URI no está definida en el entorno; usando conexión local por defecto."
+  );
+}
+
+await mongoose.connect(MONGODB_URI);
 
 console.log("Mongo conectado");
 console.log(
@@ -175,8 +187,8 @@ app.get(
   }
 );
 
-app.listen(3001, () => {
+app.listen(PORT, () => {
   console.log(
-    "API iniciada en http://localhost:3001"
+    `API iniciada en http://localhost:${PORT}`
   );
 });
